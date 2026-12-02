@@ -103,9 +103,6 @@ async getall(){
          return await this.tabledb.listRows({
          databaseId : Share.appwritedatabase,
     tableId : Share.appwritcollection,
-    queries : [
-        Query.equal("status" , "complete")
-    ]
     }) 
     } catch (error) {
         console.log("updatetask error", error.message)
@@ -144,7 +141,7 @@ async deletefile(id){
    
 }
 
-async privies(id){
+privies(id){
     try {
           return  this.buckit.getFileView({
         bucketId : Share.appwritebucket,
